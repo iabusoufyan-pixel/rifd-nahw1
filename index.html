@@ -4,7 +4,7 @@
 <title>رِفد · نحو ١</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#26364F">
-<style>body{margin:0}</style>
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
 </head><body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -671,7 +671,7 @@ async function shareImage(r, back) {
   box.hidden = false; document.body.style.overflow = 'hidden';
   const chk = document.getElementById('pledgeChk'), btn = document.getElementById('pledgeBtn');
   chk.onchange = () => { btn.disabled = !chk.checked; };
-  btn.onclick = () => { try { localStorage.setItem(PK, '1'); } catch (e) {} box.hidden = true; document.body.style.overflow = ''; };
+  btn.onclick = () => { try { localStorage.setItem(PK, '1'); } catch (e) {} box.hidden = true; box.style.display = 'none'; document.body.style.overflow = ''; window.scrollTo(0, 0); };
 })();
 /* ---------- boot ---------- */
 document.getElementById('midBtnTop').onclick = () => D && runMid();
